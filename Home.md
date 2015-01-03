@@ -1,10 +1,8 @@
-Welcome to the Mtady-Faroratra wiki!
+# Bienvenue sur le wiki de Mtady-Faroratra.
 
-It is a perl module which makes web search easy and automatic. 
+Mtady-Faroratra est un module (.pm) perl permettant de réaliser un script pour automatiser la recherche sur internet.
+Ce module a été testé sur linux mint 17 et windows 8 (Active perl).Cependant l'installation sur windows n'est pa couvert par ce wiki.
 
-Mtady faroratra was tested on linux mint 15 and windows 8 operating systems. However
-windows install are not covered here.
-
-Requirements:
+**Pré-requis:**
 - Perl 5
-- Libwww-perl or LWP perl modules, usefull for http web request/response
+- Libwww-perl ou LWP perl modules
