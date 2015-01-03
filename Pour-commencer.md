@@ -10,4 +10,4 @@ Voici ce que doit ressembler votre en-tête:<br>
 `use Mfrequest;`<br>
 `use strict;`<br>
 
-[Script exemple](https://github.com/rzafiamy/Mtady-Faroratra/getplaylist.pl)
+[Télécharger script exemple](https://github.com/rzafiamy/Mtady-Faroratra/blob/master/getplaylist.pl)
